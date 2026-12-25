@@ -70,17 +70,22 @@ there:
 
 | | Where | From |
 |---|---|---|
-| terrain and clutter | Berlin | its DGM1 and bDOM (1 m) |
-| | Brandenburg | its DGM (1 m) and bDOM (0.2 m) |
-| | Mecklenburg-Vorpommern | its DGM1 and DOM1 (1 m lidar) |
+| terrain and clutter | Germany | every state survey's 1 m terrain and surface models |
 | | the Netherlands | AHN (0.5 m lidar) |
+| | Austria | BEV's 1 m terrain and surface |
+| | France, Flanders, Norway, Estonia, Czechia, Malta, Andalucía, Catalonia, Navarra, South Tyrol | their national or regional lidar models |
+| | Poland, Galicia and five more Italian regions | their terrain, under GLO-30's clutter |
+| | the United States | USGS 3DEP (10 m terrain), under GLO-30's clutter |
 | | everywhere else | Copernicus GLO-30 |
-| buildings | Berlin, Brandenburg, Mecklenburg-Vorpommern | their LoD2 models |
+| buildings | Germany (all states but Hessen) | their LoD2 models |
 | | the Netherlands | 3DBAG |
 | | everywhere else | OpenStreetMap |
 | population | Germany | the Zensus 2022 grid |
 | | the Netherlands | the CBS 2023 grid |
-| land cover, roads, places | the world | ESA WorldCover, OpenStreetMap |
+| | Austria | Statistik Austria's 2026 grid |
+| | the United States | WorldPop's 2025 grid |
+| land cover | the world | ESA WorldCover, with NLCD's classes over it in the conterminous US |
+| roads, places | the world | OpenStreetMap |
 
 **Export zip** and **Import zip** move a pack between machines. Nodes are not
 part of geodata; they live in nodesets.
